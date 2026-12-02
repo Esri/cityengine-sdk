@@ -85,7 +85,7 @@ Please note that the individual example READMEs may include further requirements
 ### Windows
 
 * Windows 11 (64bit)
-* Required C++ compiler: Visual Studio 2022 with Toolset MSVC 14.44 or later
+* Required C++ compiler: Visual Studio 2026 with Toolset MSVC 14.51 or later
 * Required flags for extension libraries release mode: `/std:c++20 /bigobj /GR /EHsc /MD`
 
 ### Linux
